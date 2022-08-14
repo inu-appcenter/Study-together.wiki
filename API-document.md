@@ -1,9 +1,9 @@
 # 회원가입
-부가 설명
+부가 설명(생략 가능)
 ~~~javascript
 POST /signup
 ~~~
-## Request body
+- ## Request body
 ~~~
 {
 "id": "abc",
@@ -11,7 +11,7 @@ POST /signup
 "name": "John"
 }
 ~~~
-## Response
+- ## Response
 ~~~
 status code 200
 {"message": "회원가입 성공"}
