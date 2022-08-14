@@ -1,11 +1,8 @@
-API 문서 형식 예시
-
 # 회원가입
 부가 설명
 ~~~javascript
 POST /signup
 ~~~
-
 ## Request body
 ~~~
 {
@@ -14,7 +11,6 @@ POST /signup
 "name": "John"
 }
 ~~~
-
 ## Response
 ~~~
 status code 200
@@ -22,4 +18,15 @@ status code 200
 
 status code 409
 {"message": "이미 존재하는 ID입니다"}
+~~~
+
+# 글 목록 가져오기
+~~~javascript
+GET /posts
+~~~
+## Request body
+~~~
+~~~
+## Response
+~~~
 ~~~
