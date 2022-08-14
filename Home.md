@@ -1,1 +1,24 @@
-Welcome to the Study-together wiki!
+### API 문서 형식 예시
+
+# 회원가입
+~~~javascript
+POST /signup
+~~~
+
+## Request body
+~~~
+{
+"id": "abc",
+"password": "123",
+"name": "John"
+}
+~~~
+
+## Response
+~~~
+status code 200
+{"message": "회원가입 성공"}
+
+status code 409
+{"message": "이미 존재하는 ID입니다"}
+~~~
