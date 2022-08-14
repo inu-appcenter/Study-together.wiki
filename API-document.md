@@ -24,9 +24,9 @@ status code 409
 ~~~javascript
 GET /posts
 ~~~
-## Request body
+- Request body
 ~~~
 ~~~
-## Response
+-Response
 ~~~
 ~~~
