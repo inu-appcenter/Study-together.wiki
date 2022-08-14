@@ -1,6 +1,7 @@
-### API 문서 형식 예시
+# API 문서 형식 예시
 
 # 회원가입
+부가 설명
 ~~~javascript
 POST /signup
 ~~~
