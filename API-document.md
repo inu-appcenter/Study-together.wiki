@@ -1,6 +1,6 @@
-# 네이버 로그인
+# 네이버로 로그인
 ~~~javascript
-GET /naver_login
+GET /naver_OAuth/login
 ~~~
 - Response
 ~~~
@@ -14,10 +14,11 @@ Type: string
       localStorage.setItem('refresh_token', REFRESH TOKEN);
 </script>
 ~~~
+**access token은 1시간 후 만료돼 쓸 수 없게됨**
 ---
-# access token 재발급
+# 네이버 access token 재발급
 ~~~javascript
-POST /refresh_access_token
+POST /naver_OAuth/refresh_access_token
 ~~~
 - Request body
 ~~~
@@ -30,9 +31,9 @@ Type: string
 New access token
 ~~~
 ---
-# 회원정보 가져오기
+# 네이버 회원정보 가져오기
 ~~~javascript
-POST /get_member
+POST /naver_OAuth/get_member
 ~~~
 - Request body
 ~~~
