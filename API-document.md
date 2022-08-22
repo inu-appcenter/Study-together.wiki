@@ -1,30 +1,30 @@
-# 회원가입
-부가 설명(생략 가능)
+# 네이버 로그인
 ~~~javascript
-POST /signup
-~~~
-- Request body
-~~~
-{
-"id": "abc",
-"password": "123",
-"name": "John"
-}
+GET /naver_login
 ~~~
 - Response
 ~~~
-status code 200
-{"message": "회원가입 성공"}
-
-status code 409
-{"message": "이미 존재하는 ID입니다"}
+네이버 로그인을 할 URL : string
 ~~~
+- 네이버 로그인 성공하면 localStorage에 "token"의 이름으로 토큰 생성하는 자바스크립트 실행
 
-# 글 목록 가져오기
+# 회원정보 가져오기
 ~~~javascript
-GET /posts
+GET /get_member/:access_token
 ~~~
-- Request body
+-Response
+회원가입이 돼있으면
+~~~javascript
+"{registered: Yes, user: 유저 정보}" : JSON
+~~~
+회원이 아니면
+"{registered: No, profile: 네이버 프로필}" : JSON
+
+# 회원 가입
+~~~javascript
+POST /sign_up
+~~~
+-Request body
 ~~~
 ~~~
 -Response
