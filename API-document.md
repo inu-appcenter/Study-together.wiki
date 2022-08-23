@@ -42,7 +42,7 @@ Type: JSON
 ~~~
 - Response
 
-회원가입이 돼있으면
+회원가입이 돼있으면(username으로 회원여부 판단)
 ~~~
 Type: JSON
 {registered: Yes, user: 유저 정보}
