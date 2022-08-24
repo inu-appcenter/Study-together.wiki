@@ -46,11 +46,37 @@ Type: JSON
 ~~~
 Type: JSON
 {registered: Yes, user: 유저 정보}
+
+user
+{
+    username,
+    password,
+    name,
+    nickname,
+    email,
+    gender,
+    birthday,
+    interest,
+    img : 이미지의 경로
+}
 ~~~
 회원이 아니면
 ~~~
 Type: JSON
 {registered: No, profile: 네이버 프로필}
+
+profile{
+birthday : 월, 일,
+birthyear : 태어난 year,
+email : 네이버 이메일,
+gender : M 혹은 F,
+id : 고유 아이디,
+name : 실명
+}
+
+profile{
+
+}
 ~~~
 
 # 회원 가입
@@ -61,14 +87,15 @@ POST /sign_up
 ~~~javascript
 Type: FormData
 {
-    username: ,
-    password: ,
-    name: ,
-    nickname: ,
-    email: ,
-    gender: ,
-    birthday: ,
-    img:
+    username : 아이디,
+    password : 비밀번호,
+    name : 실명,
+    nickname : 별명,
+    email : abc@qwert.com,
+    gender : M 혹은 F,
+    birthday : 년 원 일,
+    interest : 관심사,
+    img : 이미지의 경로
 }
 ~~~
 - Response
