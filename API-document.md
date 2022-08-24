@@ -7,7 +7,7 @@ GET /naver_OAuth/login
 Type: string
 네이버 로그인을 할 URL (클라이언트에서 이 URL로 redirect 해야함)
 ~~~
-- 네이버 로그인 성공하면 토큰을 클라이언트에 저장하기 위해 아래의 코드를 보냄
+- 네이버 로그인 성공하면 access token과 refresh token을 클라이언트에 저장하기 위해 아래의 코드를 보냄
 ~~~javascript
 <script>
       localStorage.setItem('access_token', ACCESS TOKEN);
