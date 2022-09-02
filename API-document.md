@@ -31,7 +31,7 @@ Type: string
 New access token
 ~~~
 ---
-# 네이버 회원정보 가져오기
+# 네이버로 로그인했을 때 회원정보 가져오기
 ~~~javascript
 POST /naver_OAuth/get_member
 ~~~
@@ -51,13 +51,13 @@ user
 {
     username,
     password,
-    name,
+    name, : 실명
     nickname,
     email,
     gender,
     birthday,
-    interest,
-    img : 이미지의 경로
+    interest, : 관심사
+    img : 서버에서 이미지 파일이 저장돼있는 URI
 }
 ~~~
 회원이 아니면
@@ -66,16 +66,12 @@ Type: JSON
 {registered: No, profile: 네이버 프로필}
 
 profile{
-birthday : 월, 일,
-birthyear : 태어난 year,
-email : 네이버 이메일,
-gender : M 혹은 F,
-id : 고유 아이디,
-name : 실명
-}
-
-profile{
-
+birthday, : 월, 일
+birthyear, : 태어난 year
+email, : 네이버 이메일
+gender, : M 혹은 F
+id, : 고유 아이디
+name, : 실명
 }
 ~~~
 
@@ -95,7 +91,7 @@ Type: FormData
     gender : M 혹은 F,
     birthday : 년 원 일,
     interest : 관심사,
-    img : 이미지의 경로
+    img : 이미지 파일
 }
 ~~~
 - Response
