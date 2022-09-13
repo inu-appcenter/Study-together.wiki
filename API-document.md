@@ -106,3 +106,47 @@ Type: string
 status code: 409
 Type: string
 "ID already in use or DB error"
+
+~~~
+
+# 일반 로그인
+
+~~~javascript
+GET /auth/login
+~~~
+- Response
+
+성공
+~~~
+Type: JSON
+{User 정보, JWT Token}
+~~~
+
+실패
+~~~
+Type: JSON
+{message: 'Invalid id or password'}
+~~~
+---
+
+# 일반 로그인했을 때 회원정보 가져오기
+~~~javascript
+POST /auth/get_member
+~~~
+- Request body
+~~~
+X
+~~~
+- Response
+
+성공
+~~~
+Type: JSON
+{token: req.token, user: user}
+~~~
+
+실패
+~~~
+Type: JSON
+{message: 'User not Found!'}
+~~~
